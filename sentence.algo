@@ -1,0 +1,23 @@
+ALGORITHM sentence
+VAR
+    Letter : CHAR
+    I= INTEGER := 0;
+    X= INTEGER := 1;
+    Y= INTEGER := 0;
+BEGIN
+    Write("Enter your character:")
+ Read(Letter)
+ I:= I+1;
+ IF (Letter=" ") THEN
+    x := x + 1;
+ END_IF
+IF (Letter = "a" or Letter = "e" or Letter="i" or Letter="u" or Letter="y" or 
+ Letter="A" or Letter= "E" or Letter="I" or Letter="U" or Letter="Y") THEN
+    Y:= y+1;
+END_IF
+
+ unitl (letter = ".");
+  Write ("this is the sentence's length:"I );
+   Write ("this is the sentence's words:"X );
+  Write ("this is the sentence's vowels:"Y );
+END
